@@ -80,6 +80,14 @@ Since the Sample SCV Outbound Flow With Transcription Using Contact Lens offers 
 
 * [Sample SCV Outbound Flow From Rep With Caller ID Override](Sample SCV Outbound Flow From Rep With Caller ID Override): Sample SCV flow to override caller id for outgoing calls based on the org settings.
 
+## Agentforce Voice Flows
+
+* [Sample SCV AFV A2A Inbound Flow](Sample SCV AFV A2A Inbound Flow): Creates a voice call record in Salesforce for the inbound call, sets an Agentforce Voice (AFV) AI agent as the Amazon Connect assistant, and connects the caller to Agentforce Voice through a Lex bot using the agent-to-agent (A2A) protocol. After the AI agent interaction, the caller can press 1 to end the call or press 2 to escalate to a human agent via the Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation. Associate your phone number with this flow so customers can reach Agentforce Voice.
+Before using this flow, replace the sample AWS resource values (Wisdom assistant and AI agent ARNs, Lex bot alias, Lambda function, queue ID, and the Omni-Channel subflow ARN) with the ones from your own Amazon Connect instance.
+
+* [Sample SCV AFV Dynamic Routing Inbound Flow](Sample SCV AFV Dynamic Routing Inbound Flow): Creates a voice call record in Salesforce for the inbound call, reserves a routable phone number for PSTN global routing, and transfers the call to that number as a third-party transfer while keeping the flow running. When the transfer ends, the caller can press 1 to end the call or press 2 to be routed to a human agent via the Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation. If the voice call record can't be created or the transfer fails, the caller hears an error message and the call is disconnected.
+Before using this flow, replace the sample values (Lambda function ARN, queue ID, caller ID and destination phone numbers, country code, and the Omni-Channel subflow ARN) with the ones for your own Amazon Connect instance.
+
 ## Salesforce REST API Flows
 
 * [Sample_SCV_REST_Check_For_Open_Cases](Sample_SCV_REST_Check_For_Open_Cases): This sample contact flow demonstrates how to check for open cases using the `InvokeSalesforceRestApiFunction` Lambda function.
