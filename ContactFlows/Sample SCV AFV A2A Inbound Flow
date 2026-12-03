@@ -1,0 +1,666 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "d841eb04-7459-4c9c-8554-6c55fa4aca80",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -604,
+      "y": -188.8
+    },
+    "ActionMetadata": {
+      "Set AFV as connect assistant": {
+        "position": {
+          "x": 1326.4,
+          "y": 4
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Set AFV as connect assistant-mCKQnZmfCK"
+        ],
+        "parameters": {
+          "OrchestrationAIAgentConfiguration": {
+            "AgentAssistanceAgentVersionArn": {
+              "useAIAgentDropdown": true,
+              "aiAgentName": "salesforce-scrt2-a2a-orchestrator"
+            }
+          }
+        },
+        "fragments": {
+          "SetContactData": "Set AFV as connect assistant-mCKQnZmfCK"
+        },
+        "useAIAgentDropdown": true,
+        "aiAgentName": "salesforce-scrt2-a2a-orchestrator"
+      },
+      "Set AFV as connect assistant-mCKQnZmfCK": {
+        "position": {
+          "x": 1326.4,
+          "y": 4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "1b14c66f-0020-46df-a7cf-62bfb29bc3ed": {
+        "position": {
+          "x": 1984.8,
+          "y": -84
+        },
+        "children": [
+          "80b232cc-61f8-4710-8c90-acc13430266a",
+          "9ef32d53-0d14-4cb6-a816-5b6a9a59a0cf"
+        ],
+        "parameters": {
+          "WisdomAssistantArn": {
+            "useAIAgentDropdown": true,
+            "aiAgentName": "salesforce-scrt2-a2a-orchestrator",
+            "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:958125727034:ai-agent/389c0e39-0e43-4af3-83d8-315e04301963/ac0d0f59-9497-4f60-960c-4907b9fe28fe:$LATEST"
+          }
+        },
+        "fragments": {
+          "SetContactData": "80b232cc-61f8-4710-8c90-acc13430266a"
+        },
+        "useAIAgentDropdown": true,
+        "aiAgentName": "salesforce-scrt2-a2a-orchestrator",
+        "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:958125727034:ai-agent/389c0e39-0e43-4af3-83d8-315e04301963/ac0d0f59-9497-4f60-960c-4907b9fe28fe:$LATEST"
+      },
+      "80b232cc-61f8-4710-8c90-acc13430266a": {
+        "position": {
+          "x": 1984.8,
+          "y": -84
+        },
+        "dynamicParams": []
+      },
+      "9ef32d53-0d14-4cb6-a816-5b6a9a59a0cf": {
+        "position": {
+          "x": 1984.8,
+          "y": -84
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "scv-a2a-test",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "scv-third-party-a2a-bot"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "x-amz-lex:qic-audio-passthrough": false,
+          "x-amz-lex:q-in-connect:ai-agent-arn": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "scv-third-party-a2a-bot",
+        "lexV2BotAliasName": "scv-a2a-test",
+        "conditionMetadata": []
+      },
+      "d9b2c7f2-70d5-4c7e-9e17-56121e8fcf43": {
+        "position": {
+          "x": 2428,
+          "y": 293.6
+        }
+      },
+      "7ba250e4-1f94-461d-8e9a-4145cbf04197": {
+        "position": {
+          "x": 2642.4,
+          "y": 289.6
+        },
+        "dynamicParams": []
+      },
+      "f096d844-7043-459c-b533-c4aa102f35e6": {
+        "position": {
+          "x": -12,
+          "y": -212
+        }
+      },
+      "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac": {
+        "position": {
+          "x": 1096,
+          "y": 12.8
+        }
+      },
+      "22930214-7835-448e-a9e8-229baa82580c": {
+        "position": {
+          "x": 2889.6,
+          "y": 292
+        }
+      },
+      "19293c27-bd7a-446f-8e51-ad87c183fa21": {
+        "position": {
+          "x": 2876.8,
+          "y": -388
+        }
+      },
+      "b53b7c46-10e4-426d-8ca6-b4d25a7ca1cf": {
+        "position": {
+          "x": 2881.6,
+          "y": -159.2
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation"
+          }
+        },
+        "ContactFlow": {
+          "text": "Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation"
+        }
+      },
+      "edd3386e-4552-4703-89a0-83c62b87d662": {
+        "position": {
+          "x": 3253.6,
+          "y": 195.2
+        }
+      },
+      "23dd97fe-037e-4db2-a889-4f1fc5e921fa": {
+        "position": {
+          "x": 2653.6,
+          "y": -44
+        }
+      },
+      "fb70a3ac-3d11-426b-a2ae-35765a86f7f3": {
+        "position": {
+          "x": -237.6,
+          "y": -228
+        },
+        "parameters": {
+          "QueueId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "d841eb04-7459-4c9c-8554-6c55fa4aca80": {
+        "position": {
+          "x": -473.6,
+          "y": -227.2
+        },
+        "dynamicParams": []
+      },
+      "60226e5c-be81-4440-8764-a7e53eb3262b": {
+        "position": {
+          "x": 219.2,
+          "y": -228
+        }
+      },
+      "492a2f3e-80b7-4dc5-8c58-e83458e7bbe5": {
+        "position": {
+          "x": 716,
+          "y": -305.6
+        }
+      },
+      "10608eab-7c0d-46bf-b312-cb1e2c223dac": {
+        "position": {
+          "x": 716.8,
+          "y": -54.4
+        }
+      },
+      "818acd95-b5b6-4e28-bdd2-87c43aa33fc1": {
+        "position": {
+          "x": 456,
+          "y": -228
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "JakeTestCC-InvokeTelephonyIntegrationApiFunction:active"
+          }
+        },
+        "dynamicMetadata": {
+          "methodName": false
+        }
+      },
+      "c4f83d14-eec5-49f0-ab94-45d01b795ae7": {
+        "position": {
+          "x": 1595.2,
+          "y": -88
+        }
+      },
+      "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8": {
+        "position": {
+          "x": 2428.8,
+          "y": 85.6
+        }
+      },
+      "9b96db7e-a77c-4670-99f9-3b12c1dc23f8": {
+        "position": {
+          "x": 2346.4,
+          "y": -322.4
+        },
+        "conditionMetadata": [
+          {
+            "id": "3b594d02-595f-4733-89d2-c0fa08c33192",
+            "value": "1"
+          },
+          {
+            "id": "292e8c5e-7973-42a1-ade7-657eac883719",
+            "value": "2"
+          }
+        ]
+      }
+    },
+    "Annotations": [],
+    "name": "AFV A2A Inbound Flow WITH Escalation",
+    "description": "Creates a voice call record in Salesforce for the inbound call and transfers the call to the SCV Omni-Channel subflow.",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "arn:aws:wisdom:us-west-2:958125727034:assistant/389c0e39-0e43-4af3-83d8-315e04301963",
+        "OrchestrationAIAgentConfiguration": {
+          "AgentAssistanceAgentVersionArn": "arn:aws:wisdom:us-west-2:958125727034:ai-agent/389c0e39-0e43-4af3-83d8-315e04301963/ac0d0f59-9497-4f60-960c-4907b9fe28fe:$LATEST"
+        }
+      },
+      "Identifier": "Set AFV as connect assistant",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "Set AFV as connect assistant-mCKQnZmfCK",
+        "Errors": [
+          {
+            "NextAction": "d9b2c7f2-70d5-4c7e-9e17-56121e8fcf43",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "Set AFV as connect assistant-mCKQnZmfCK",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "c4f83d14-eec5-49f0-ab94-45d01b795ae7",
+        "Errors": [
+          {
+            "NextAction": "d9b2c7f2-70d5-4c7e-9e17-56121e8fcf43",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "arn:aws:wisdom:us-west-2:958125727034:assistant/389c0e39-0e43-4af3-83d8-315e04301963"
+      },
+      "Identifier": "1b14c66f-0020-46df-a7cf-62bfb29bc3ed",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "80b232cc-61f8-4710-8c90-acc13430266a",
+        "Errors": [
+          {
+            "NextAction": "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "80b232cc-61f8-4710-8c90-acc13430266a",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "9ef32d53-0d14-4cb6-a816-5b6a9a59a0cf",
+        "Errors": [
+          {
+            "NextAction": "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Attempting transfer to Agentforce voice.",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-west-2:958125727034:bot-alias/KLUK46DM7L/I3JQRGQIMI"
+        },
+        "LexSessionAttributes": {
+          "x-amz-lex:qic-audio-passthrough": "true",
+          "x-amz-lex:q-in-connect:ai-agent-arn": "arn:aws:wisdom:us-west-2:958125727034:ai-agent/389c0e39-0e43-4af3-83d8-315e04301963/ac0d0f59-9497-4f60-960c-4907b9fe28fe:$LATEST"
+        }
+      },
+      "Identifier": "9ef32d53-0d14-4cb6-a816-5b6a9a59a0cf",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8",
+        "Errors": [
+          {
+            "NextAction": "9b96db7e-a77c-4670-99f9-3b12c1dc23f8",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Failed to set Connect Assistant"
+      },
+      "Identifier": "d9b2c7f2-70d5-4c7e-9e17-56121e8fcf43",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+        "Errors": [
+          {
+            "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "error": "Failed to transfer to omni routing flow."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+        "Errors": [
+          {
+            "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "f096d844-7043-459c-b533-c4aa102f35e6",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "60226e5c-be81-4440-8764-a7e53eb3262b"
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Proceeding to set connect assistant for this session"
+      },
+      "Identifier": "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Set AFV as connect assistant",
+        "Errors": [
+          {
+            "NextAction": "Set AFV as connect assistant",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "I'm sorry. We have encountered an error and cannot currently handle your call. Please try again later. We apologize for any inconvenience. Goodbye."
+      },
+      "Identifier": "22930214-7835-448e-a9e8-229baa82580c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Proceeding to disconnect the call. Goodbye and have a great day"
+      },
+      "Identifier": "19293c27-bd7a-446f-8e51-ad87c183fa21",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "arn:aws:connect:us-west-2:958125727034:instance/742dfa0d-0dde-48f3-a498-51695958ac78/contact-flow/da115d69-3a88-4e1a-90c2-b5dcace9a63d"
+      },
+      "Identifier": "b53b7c46-10e4-426d-8ca6-b4d25a7ca1cf",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "edd3386e-4552-4703-89a0-83c62b87d662",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "The amazon connect flow has successfully resumed but error processing customer input. Proceeding to call termination."
+      },
+      "Identifier": "23dd97fe-037e-4db2-a889-4f1fc5e921fa",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "$.Attributes.BasicQueueId"
+      },
+      "Identifier": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "f096d844-7043-459c-b533-c4aa102f35e6",
+        "Errors": [
+          {
+            "NextAction": "f096d844-7043-459c-b533-c4aa102f35e6",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "BasicQueueId": "49c1d36d-8566-41f4-946a-34ad86ab9a8e"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "d841eb04-7459-4c9c-8554-6c55fa4aca80",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+        "Errors": [
+          {
+            "NextAction": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Thank you for calling. "
+      },
+      "Identifier": "60226e5c-be81-4440-8764-a7e53eb3262b",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "818acd95-b5b6-4e28-bdd2-87c43aa33fc1",
+        "Errors": [
+          {
+            "NextAction": "818acd95-b5b6-4e28-bdd2-87c43aa33fc1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Successfully created the Voice Call on IVR for context linking"
+      },
+      "Identifier": "492a2f3e-80b7-4dc5-8c58-e83458e7bbe5",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac",
+        "Errors": [
+          {
+            "NextAction": "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Failed to Create Voice Call for Context Linknig"
+      },
+      "Identifier": "10608eab-7c0d-46bf-b312-cb1e2c223dac",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac",
+        "Errors": [
+          {
+            "NextAction": "d0c7145b-c9bd-4399-a6f8-ec8b3cc83cac",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:us-west-2:958125727034:function:JakeTestCC-InvokeTelephonyIntegrationApiFunction:active",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "methodName": "createVoiceCall"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "818acd95-b5b6-4e28-bdd2-87c43aa33fc1",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "492a2f3e-80b7-4dc5-8c58-e83458e7bbe5",
+        "Errors": [
+          {
+            "NextAction": "10608eab-7c0d-46bf-b312-cb1e2c223dac",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Successfully set Connect Assistant. Proceeding to attempt to transfer to Agentforce Voice via A to A protocol"
+      },
+      "Identifier": "c4f83d14-eec5-49f0-ab94-45d01b795ae7",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "1b14c66f-0020-46df-a7cf-62bfb29bc3ed",
+        "Errors": [
+          {
+            "NextAction": "1b14c66f-0020-46df-a7cf-62bfb29bc3ed",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Some error occured in A to A transfer block"
+      },
+      "Identifier": "f3fb25e5-f7dc-4c1b-b95c-6b76c59cc4c8",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+        "Errors": [
+          {
+            "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "Text": "Did the agent solve your issue? If so press 1. If not, press 2 to be connected to a human agent."
+      },
+      "Identifier": "9b96db7e-a77c-4670-99f9-3b12c1dc23f8",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "23dd97fe-037e-4db2-a889-4f1fc5e921fa",
+        "Conditions": [
+          {
+            "NextAction": "19293c27-bd7a-446f-8e51-ad87c183fa21",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "b53b7c46-10e4-426d-8ca6-b4d25a7ca1cf",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "23dd97fe-037e-4db2-a889-4f1fc5e921fa",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "23dd97fe-037e-4db2-a889-4f1fc5e921fa",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "23dd97fe-037e-4db2-a889-4f1fc5e921fa",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
