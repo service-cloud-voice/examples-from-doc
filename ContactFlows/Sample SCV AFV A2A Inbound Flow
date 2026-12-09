@@ -198,7 +198,7 @@
         },
         "parameters": {
           "LambdaFunctionARN": {
-            "displayName": "JakeTestCC-InvokeTelephonyIntegrationApiFunction:active"
+            "displayName": "YourCC-InvokeTelephonyIntegrationApiFunction:active"
           }
         },
         "dynamicMetadata": {
@@ -560,7 +560,7 @@
     },
     {
       "Parameters": {
-        "LambdaFunctionARN": "arn:aws:lambda:us-west-2:958125727034:function:JakeTestCC-InvokeTelephonyIntegrationApiFunction:active",
+        "LambdaFunctionARN": "arn:aws:lambda:us-west-2:958125727034:function:YourCC-InvokeTelephonyIntegrationApiFunction:active",
         "InvocationTimeLimitSeconds": "8",
         "InvocationType": "SYNCHRONOUS",
         "LambdaInvocationAttributes": {
