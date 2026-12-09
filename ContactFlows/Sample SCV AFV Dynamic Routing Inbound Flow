@@ -1,0 +1,731 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "d841eb04-7459-4c9c-8554-6c55fa4aca80",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 14.4,
+      "y": 28.8
+    },
+    "ActionMetadata": {
+      "22930214-7835-448e-a9e8-229baa82580c": {
+        "position": {
+          "x": 3968.8,
+          "y": 145.6
+        }
+      },
+      "9efa49ba-c691-43a7-a841-de223a69e240": {
+        "position": {
+          "x": 3184,
+          "y": 164.8
+        }
+      },
+      "d44e10c5-eba4-4f25-872b-248a26e069fd": {
+        "position": {
+          "x": 3063.2,
+          "y": -297.6
+        }
+      },
+      "7ba250e4-1f94-461d-8e9a-4145cbf04197": {
+        "position": {
+          "x": 3698.4,
+          "y": -113.6
+        },
+        "dynamicParams": []
+      },
+      "556b83b5-ec6c-41ad-9b6b-b5e7e3a556c5": {
+        "position": {
+          "x": 3156.8,
+          "y": -78.4
+        }
+      },
+      "60372a47-1331-4e8f-82d9-eecfd43396a6": {
+        "position": {
+          "x": 3442.4,
+          "y": -100
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation"
+          }
+        },
+        "ContactFlow": {
+          "text": "Sample SCV Omni-Channel Subflow - Basic Routing With Case Creation"
+        }
+      },
+      "edd3386e-4552-4703-89a0-83c62b87d662": {
+        "position": {
+          "x": 4247.2,
+          "y": 211.2
+        }
+      },
+      "da1c87de-5857-4a04-858e-8e53090ef529": {
+        "position": {
+          "x": 1420,
+          "y": 384
+        },
+        "dynamicParams": []
+      },
+      "f096d844-7043-459c-b533-c4aa102f35e6": {
+        "position": {
+          "x": 614.4,
+          "y": 21.6
+        }
+      },
+      "fb70a3ac-3d11-426b-a2ae-35765a86f7f3": {
+        "position": {
+          "x": 385.6,
+          "y": 31.2
+        },
+        "parameters": {
+          "QueueId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "d841eb04-7459-4c9c-8554-6c55fa4aca80": {
+        "position": {
+          "x": 138.4,
+          "y": 30.4
+        },
+        "dynamicParams": []
+      },
+      "450e8ace-c3c7-49ac-bb21-dea2a7831d11": {
+        "position": {
+          "x": 821.6,
+          "y": 580
+        },
+        "parameters": {
+          "Attributes": {
+            "jwtTokenTesting": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "jwtTokenTesting"
+        ]
+      },
+      "60226e5c-be81-4440-8764-a7e53eb3262b": {
+        "position": {
+          "x": 802.4,
+          "y": 5.6
+        }
+      },
+      "testGetJwtTokenlambda": {
+        "position": {
+          "x": 861.6,
+          "y": 249.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "voicecc-InvokeTelephonyIntegrationApiFunction:active"
+          }
+        },
+        "dynamicMetadata": {
+          "methodName": false
+        }
+      },
+      "33fdf4c5-aee5-4bfb-aabe-50856d350862": {
+        "position": {
+          "x": 1158.4,
+          "y": 396
+        }
+      },
+      "145e7528-4def-4a96-bc3c-54e5c18e67f3": {
+        "position": {
+          "x": 2814.4,
+          "y": -175.2
+        },
+        "conditionMetadata": [
+          {
+            "id": "1aaf494e-4b92-4f4b-b2d1-7060193389fa",
+            "value": "1"
+          },
+          {
+            "id": "3f98198b-4ff5-4be4-ab8c-0cc74e434700",
+            "value": "2"
+          }
+        ]
+      },
+      "dd34a3bd-27e0-47b6-947d-74e5f636e12a": {
+        "position": {
+          "x": 2508.8,
+          "y": -85.6
+        },
+        "parameters": {
+          "ThirdPartyPhoneNumber": {
+            "countryCode": "",
+            "useDynamic": true
+          },
+          "CallerId": {
+            "Number": {
+              "displayName": "+81343267212",
+              "inputOption": "claimed"
+            }
+          }
+        },
+        "callerIdSource": "claimed"
+      },
+      "cbdfd3d3-ebfd-43a0-aad5-f4d9cd386e85": {
+        "position": {
+          "x": 2656,
+          "y": 303.2
+        }
+      },
+      "a3d0a693-acfc-46e3-a106-c35fd3174264": {
+        "position": {
+          "x": 2296,
+          "y": -130.4
+        },
+        "parameters": {
+          "Attributes": {
+            "dynamicRoutingNumber": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "dynamicRoutingNumber"
+        ]
+      },
+      "InvokePSTNGlobalLambda": {
+        "position": {
+          "x": 1768,
+          "y": -172
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "voicecc-InvokeTelephonyIntegrationApiFunction:active"
+          },
+          "LambdaInvocationAttributes": {
+            "fromNumber": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "methodName": false,
+          "countryCode": false,
+          "fromNumber": true,
+          "toNumber": false,
+          "callId": false,
+          "transactionId": false
+        }
+      },
+      "256e1178-db25-4973-9b9f-1e6b63906cb1": {
+        "position": {
+          "x": 2218.4,
+          "y": 545.6
+        },
+        "dynamicParams": []
+      },
+      "invokeTelephony": {
+        "position": {
+          "x": 1292,
+          "y": 12
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "voicecc-InvokeTelephonyIntegrationApiFunction:active"
+          }
+        },
+        "dynamicMetadata": {
+          "methodName": false
+        }
+      },
+      "52beb368-06bb-4494-93b1-4be3a824d41f": {
+        "position": {
+          "x": 1502.4,
+          "y": -195.2
+        },
+        "parameters": {
+          "Attributes": {
+            "voiceCallId": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "voiceCallId"
+        ]
+      }
+    },
+    "Annotations": [],
+    "name": "Dynamic Voice Routing Amazon flow",
+    "description": "Sample SCV Flow for PSTN Global Routing",
+    "type": "contactFlow",
+    "status": "published",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "I'm sorry. We have encountered an error and cannot currently handle your call. Please try again later. We apologize for any inconvenience. Goodbye."
+      },
+      "Identifier": "22930214-7835-448e-a9e8-229baa82580c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "The amazon connect flow has successfully resumed but error processing customer input. Proceeding to call termination."
+      },
+      "Identifier": "9efa49ba-c691-43a7-a841-de223a69e240",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+        "Errors": [
+          {
+            "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "The amazon connect flow has successfully resumed and customer selected that bot resolved. Proceeding to call termination."
+      },
+      "Identifier": "d44e10c5-eba4-4f25-872b-248a26e069fd",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "error": "Failed to transfer to omni routing flow."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+        "Errors": [
+          {
+            "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "The amazon connect flow has successfully resumed and customer selected to connect to agent. Proceeding to routing to human agent."
+      },
+      "Identifier": "556b83b5-ec6c-41ad-9b6b-b5e7e3a556c5",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "60372a47-1331-4e8f-82d9-eecfd43396a6",
+        "Errors": [
+          {
+            "NextAction": "60372a47-1331-4e8f-82d9-eecfd43396a6",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "arn:aws:connect:ap-northeast-1:674948790788:instance/a3b32668-4d2a-4d56-966b-5445678209f2/contact-flow/ab0faf4f-8751-4ea5-a96c-088d30b13aeb"
+      },
+      "Identifier": "60372a47-1331-4e8f-82d9-eecfd43396a6",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+        "Errors": [
+          {
+            "NextAction": "7ba250e4-1f94-461d-8e9a-4145cbf04197",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "edd3386e-4552-4703-89a0-83c62b87d662",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "error": "VoiceCall record creation failed."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "da1c87de-5857-4a04-858e-8e53090ef529",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "f096d844-7043-459c-b533-c4aa102f35e6",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "60226e5c-be81-4440-8764-a7e53eb3262b"
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "$.Attributes.BasicQueueId"
+      },
+      "Identifier": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "f096d844-7043-459c-b533-c4aa102f35e6",
+        "Errors": [
+          {
+            "NextAction": "f096d844-7043-459c-b533-c4aa102f35e6",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "BasicQueueId": "9e573bee-2b34-40df-b9e3-32a34aff9489"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "d841eb04-7459-4c9c-8554-6c55fa4aca80",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+        "Errors": [
+          {
+            "NextAction": "fb70a3ac-3d11-426b-a2ae-35765a86f7f3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "jwtTokenTesting": "$.LambdaInvocation.ResultData.token"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "450e8ace-c3c7-49ac-bb21-dea2a7831d11",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "33fdf4c5-aee5-4bfb-aabe-50856d350862",
+        "Errors": [
+          {
+            "NextAction": "33fdf4c5-aee5-4bfb-aabe-50856d350862",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Thank you for calling. Calls may be monitored for quality assurance."
+      },
+      "Identifier": "60226e5c-be81-4440-8764-a7e53eb3262b",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "testGetJwtTokenlambda",
+        "Errors": [
+          {
+            "NextAction": "testGetJwtTokenlambda",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:ap-northeast-1:674948790788:function:voicecc-InvokeTelephonyIntegrationApiFunction:active",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "methodName": "getJwtToken"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "testGetJwtTokenlambda",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "450e8ace-c3c7-49ac-bb21-dea2a7831d11",
+        "Errors": [
+          {
+            "NextAction": "450e8ace-c3c7-49ac-bb21-dea2a7831d11",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "33fdf4c5-aee5-4bfb-aabe-50856d350862",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "da1c87de-5857-4a04-858e-8e53090ef529",
+        "Conditions": [
+          {
+            "NextAction": "invokeTelephony",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "da1c87de-5857-4a04-858e-8e53090ef529",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Did the agent solve your issue? If so press 1. If not, press 2 to be connected to a human agent.",
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5"
+      },
+      "Identifier": "145e7528-4def-4a96-bc3c-54e5c18e67f3",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "9efa49ba-c691-43a7-a841-de223a69e240",
+        "Conditions": [
+          {
+            "NextAction": "d44e10c5-eba4-4f25-872b-248a26e069fd",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "556b83b5-ec6c-41ad-9b6b-b5e7e3a556c5",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9efa49ba-c691-43a7-a841-de223a69e240",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "9efa49ba-c691-43a7-a841-de223a69e240",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "9efa49ba-c691-43a7-a841-de223a69e240",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ThirdPartyPhoneNumber": "$.Attributes.dynamicRoutingNumber",
+        "ThirdPartyConnectionTimeLimitSeconds": "30",
+        "ContinueFlowExecution": "True",
+        "CallerId": {
+          "Number": "+81343267212"
+        }
+      },
+      "Identifier": "dd34a3bd-27e0-47b6-947d-74e5f636e12a",
+      "Type": "TransferParticipantToThirdParty",
+      "Transitions": {
+        "NextAction": "145e7528-4def-4a96-bc3c-54e5c18e67f3",
+        "Errors": [
+          {
+            "NextAction": "cbdfd3d3-ebfd-43a0-aad5-f4d9cd386e85",
+            "ErrorType": "CallFailed"
+          },
+          {
+            "NextAction": "cbdfd3d3-ebfd-43a0-aad5-f4d9cd386e85",
+            "ErrorType": "ConnectionTimeLimitExceeded"
+          },
+          {
+            "NextAction": "cbdfd3d3-ebfd-43a0-aad5-f4d9cd386e85",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Attempt to transfer failed. Terminating call."
+      },
+      "Identifier": "cbdfd3d3-ebfd-43a0-aad5-f4d9cd386e85",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+        "Errors": [
+          {
+            "NextAction": "edd3386e-4552-4703-89a0-83c62b87d662",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "dynamicRoutingNumber": "$.External.routableNumber"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "a3d0a693-acfc-46e3-a106-c35fd3174264",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "dd34a3bd-27e0-47b6-947d-74e5f636e12a",
+        "Errors": [
+          {
+            "NextAction": "dd34a3bd-27e0-47b6-947d-74e5f636e12a",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:ap-northeast-1:674948790788:function:voicecc-InvokeTelephonyIntegrationApiFunction:active",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "methodName": "reserveRoutableNumber",
+          "countryCode": "US",
+          "fromNumber": "$.SystemEndpoint.Address",
+          "toNumber": "+81805678265",
+          "callId": "$.Attributes.voiceCallId",
+          "transactionId": "abcd1234"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "InvokePSTNGlobalLambda",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "a3d0a693-acfc-46e3-a106-c35fd3174264",
+        "Errors": [
+          {
+            "NextAction": "a3d0a693-acfc-46e3-a106-c35fd3174264",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "error": "Failed to parse the result of the voice call creation lambda."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "256e1178-db25-4973-9b9f-1e6b63906cb1",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+        "Errors": [
+          {
+            "NextAction": "22930214-7835-448e-a9e8-229baa82580c",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:ap-northeast-1:674948790788:function:voicecc-InvokeTelephonyIntegrationApiFunction:active",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "methodName": "createVoiceCall"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "invokeTelephony",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "52beb368-06bb-4494-93b1-4be3a824d41f",
+        "Errors": [
+          {
+            "NextAction": "33fdf4c5-aee5-4bfb-aabe-50856d350862",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "voiceCallId": "$.External.voiceCallId"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "52beb368-06bb-4494-93b1-4be3a824d41f",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "InvokePSTNGlobalLambda",
+        "Errors": [
+          {
+            "NextAction": "256e1178-db25-4973-9b9f-1e6b63906cb1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
